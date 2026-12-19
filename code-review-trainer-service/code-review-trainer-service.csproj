@@ -12,7 +12,7 @@
     <!-- Prerelease on purpose: the only GA release (2.1.0) is capped at service API version
          2024-10-21; newer API versions are only in the prereleases. Move to GA when one ships. -->
     <PackageReference Include="Azure.AI.OpenAI" Version="2.9.0-beta.1" />
-    <PackageReference Include="Azure.Core" Version="1.65.0" />
+    <PackageReference Include="Azure.Core" Version="1.65.1" />
     <PackageReference Include="Microsoft.AspNetCore.Authentication.JwtBearer" Version="10.0.16" />
     <!-- Not used directly: JwtBearer brings in 10.0.2, which has GHSA-jhxf-6qff-p2jg. Drop this once it asks for 10.0.16 or later. -->
     <PackageReference Include="Microsoft.Bcl.Cryptography" Version="10.0.16" />
